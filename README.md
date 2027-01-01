@@ -28,8 +28,7 @@ The pass mark fixed before scoring was 99%. **It was not reached in either trial
 ## Columns
 
 `cdli_id`, `period`, `surface`, `column`, `line` locate the case. `numeral_damaged` is true if the edition marks the numeral with #.
-`system` is `count` or `grain_capacity`; `n14_value` is 10 or 6. `value_in_n01` is the quantity in units of N01 (a fraction such as
-`61/5` is exact). `basis` is `total`, `context` or `total+context`. `capacity_score` is the model score (1 = capacity); rows were
+`system` is `count` or `grain_capacity`; `n14_value` is 10 or 6. `value_in_n01` is the quantity in units of N01. `basis` is `total`, `context` or `total+context`. `capacity_score` is the model score (1 = capacity); rows were
 decided at 0.85 and above or 0.05 and below.
 
 ## Method and reproduction
