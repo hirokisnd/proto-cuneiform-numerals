@@ -1,0 +1,378 @@
+{
+ "eligible": 102,
+ "answered": 37,
+ "right": 27,
+ "baseline": 11,
+ "answers": [
+  [
+   "P000813",
+   2,
+   0.97,
+   "5",
+   "count",
+   "obverse, main lines",
+   "5(N01) , ZATU718?",
+   true
+  ],
+  [
+   "P000834",
+   3,
+   0.89,
+   "2",
+   "count",
+   "obverse, main lines",
+   "3(N02) ,",
+   false
+  ],
+  [
+   "P001239",
+   0,
+   0.91,
+   "14",
+   "count",
+   "obverse, main lines",
+   "1(N14) 4(N01) , |DUG~bx1(N57)|",
+   true
+  ],
+  [
+   "P001367",
+   0,
+   0.93,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01) , AB~a",
+   true
+  ],
+  [
+   "P001382",
+   6,
+   0.98,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01)# , ZATU631#",
+   true
+  ],
+  [
+   "P001922",
+   4,
+   0.83,
+   "2",
+   "count",
+   "obverse, main lines",
+   "7(N01) , AN NAGAR~a",
+   false
+  ],
+  [
+   "P002599",
+   0,
+   0.86,
+   "3",
+   "count",
+   "obverse, main lines",
+   "3(N01) , BA",
+   true
+  ],
+  [
+   "P003065",
+   0,
+   0.93,
+   "2",
+   "count",
+   "obverse, main lines",
+   "2(N02) , [...]",
+   false
+  ],
+  [
+   "P003075",
+   4,
+   0.93,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01) , GA2~a1 KU6~a",
+   true
+  ],
+  [
+   "P003199",
+   1,
+   0.87,
+   "300",
+   "count",
+   "obverse, main lines",
+   "5(N34) , X",
+   true
+  ],
+  [
+   "P003252",
+   2,
+   0.9,
+   "2",
+   "bisex",
+   "obverse, main lines",
+   "2(N01) , |GURUSZ~ax2(N14)| TUG2~a@g TUG2~a?",
+   true
+  ],
+  [
+   "P004249",
+   7,
+   0.88,
+   "3",
+   "count",
+   "obverse, main lines",
+   "3(N01) , SILA4~b",
+   true
+  ],
+  [
+   "P004362",
+   6,
+   0.92,
+   "1",
+   "bisex",
+   "obverse, main lines",
+   "2(N02) ,",
+   false
+  ],
+  [
+   "P005080",
+   3,
+   0.83,
+   "11/10",
+   "grain",
+   "obverse, main lines",
+   "1(N01) 1(N24) , ZATU659 AB~a",
+   true
+  ],
+  [
+   "P005105",
+   0,
+   0.86,
+   "23",
+   "count",
+   "obverse, main lines",
+   "2(N19) 3(N04) ,",
+   false
+  ],
+  [
+   "P005251",
+   1,
+   0.91,
+   "80",
+   "count",
+   "obverse, main lines",
+   "1(N34) 2(N14) , EN~a PA~a AN ZATU686~b",
+   true
+  ],
+  [
+   "P005410",
+   0,
+   0.89,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01) , UTUA~a 3(N57)#",
+   true
+  ],
+  [
+   "P005470",
+   1,
+   0.8,
+   "5",
+   "count",
+   "obverse, main lines",
+   "5(N01) , BARA2~a GAL~a MAR~b",
+   true
+  ],
+  [
+   "P005475",
+   2,
+   0.98,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01) , SZUM NU@g DI",
+   true
+  ],
+  [
+   "P006039",
+   2,
+   1.0,
+   "1",
+   "grain",
+   "obverse, main lines",
+   "1(N01) BAHAR2~b PAP~a",
+   true
+  ],
+  [
+   "P006059",
+   3,
+   0.99,
+   "1",
+   "bisex",
+   "obverse, main lines",
+   "1(N01) , EN~a RU BU~a",
+   true
+  ],
+  [
+   "P006060",
+   2,
+   0.89,
+   "2",
+   "bisex",
+   "obverse, main lines",
+   "2(N01) , NI~a GIR3~c",
+   true
+  ],
+  [
+   "P006146",
+   2,
+   0.88,
+   "11",
+   "bisex",
+   "obverse, main lines",
+   "1(N14) 1(N01) , UTUA~a",
+   true
+  ],
+  [
+   "P006250",
+   3,
+   0.87,
+   "1094",
+   "count",
+   "obverse, main lines",
+   "1(N48) 8(N34) 1(N14) 2(N01) , SZE3",
+   false
+  ],
+  [
+   "P006353",
+   2,
+   0.99,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01) , UD5~a#",
+   true
+  ],
+  [
+   "P235786",
+   12,
+   0.92,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01) 3(N57) , PAP~a MAR~a",
+   false
+  ],
+  [
+   "P252163",
+   2,
+   0.88,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01) , NUN~b",
+   true
+  ],
+  [
+   "P252170",
+   3,
+   0.93,
+   "2",
+   "count",
+   "obverse, main lines",
+   "2(N01) , AN TE MAR~a",
+   true
+  ],
+  [
+   "P252188",
+   0,
+   0.95,
+   "14",
+   "count",
+   "obverse, main lines",
+   "1(N14) 4(N01) , SAL KISZ",
+   true
+  ],
+  [
+   "P325351",
+   5,
+   0.94,
+   "3",
+   "count",
+   "obverse, main lines",
+   "3(N01) 3(N57) , PAP~a",
+   false
+  ],
+  [
+   "P325353",
+   2,
+   0.83,
+   "3",
+   "count",
+   "obverse, main lines",
+   "3(N01) , AMA~a",
+   true
+  ],
+  [
+   "P325356",
+   2,
+   0.84,
+   "1",
+   "grain",
+   "obverse, main lines",
+   "9(N01) UD5~a",
+   false
+  ],
+  [
+   "P325357",
+   7,
+   0.96,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01) , UDUNITA~a",
+   true
+  ],
+  [
+   "P382662",
+   3,
+   0.87,
+   "3",
+   "count",
+   "obverse, main lines",
+   "3(N01) , SANGA~a 3(N57)",
+   true
+  ],
+  [
+   "P387735",
+   2,
+   0.85,
+   "4",
+   "count",
+   "obverse, main lines",
+   "2(N57) , SZU",
+   false
+  ],
+  [
+   "P387741",
+   3,
+   0.96,
+   "1",
+   "count",
+   "obverse, main lines",
+   "1(N01) , |SIxTUN3~a|",
+   true
+  ],
+  [
+   "P499393",
+   3,
+   0.88,
+   "4",
+   "count",
+   "obverse, main lines",
+   "4(N01) , PAP~a |MUSZEN.X|",
+   true
+  ]
+ ]
+}

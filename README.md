@@ -28,6 +28,7 @@ The pass mark fixed before scoring was 99%. **It was not reached in either trial
 ## Notes on single tablets
 
 - [`notes/ms-2437-total.md`](notes/ms-2437-total.md): the unexplained total "62 SAG" on MS 2437 (P006054) equals the number of entries on the tablet, not the number of people.
+- [`notes/failed-attempts/`](notes/failed-attempts/README.md): seven attempts to learn more from these accounts that did not reach the pass mark, with results, mistakes and code.
 
 ## Columns
 
