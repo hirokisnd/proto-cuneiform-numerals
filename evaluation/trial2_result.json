@@ -1,0 +1,64 @@
+{
+ "train": 1055,
+ "n": 330,
+ "notation": {
+  "emitC": 80,
+  "emitX": 64,
+  "wrongC": 1,
+  "wrongX": 2,
+  "rates": [
+   0.9875,
+   0.9688,
+   0.9753,
+   0.9841
+  ]
+ },
+ "fresh_tablets_only": {
+  "emitC": 19,
+  "emitX": 27,
+  "wrongC": 0,
+  "wrongX": 1,
+  "rates": [
+   1.0,
+   0.963,
+   0.95,
+   1.0
+  ]
+ },
+ "errors": [
+  [
+   "X",
+   0.954,
+   "P212396",
+   "obverse",
+   "1.a",
+   "8(N01)# , GAR |U4x2(N57)| AB~a"
+  ],
+  [
+   "C",
+   0.014,
+   "P005150",
+   "reverse",
+   "2",
+   "2(N14)# 8(N14) , BA"
+  ],
+  [
+   "C",
+   0.042,
+   "P001498",
+   "obverse",
+   "1",
+   "2(N45)# 6(N14) , EN~b"
+  ]
+ ],
+ "totals": {
+  "n": 44,
+  "emitted": 28,
+  "by": {
+   "C": 10,
+   "X": 18
+  },
+  "agree": 28,
+  "disagree": []
+ }
+}

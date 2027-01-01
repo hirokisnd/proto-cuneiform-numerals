@@ -1,0 +1,5 @@
+# proto-cuneiform-numerals
+> Estimated number system (count: N14=10; grain capacity: N14=6) and value for 1,117 ambiguous proto-cuneiform numerals, keyed to CDLI P-numbers. Not a decipherment. The preregistered 99% gate was missed; measured accuracy 96.9-98.8% (trial 2).
+- data/readings.jsonl: one JSON object per numeral; fields are described in README.md
+- evaluation/: rules fixed before scoring, results, and every known error
+- reproduce.sh: rebuilds everything

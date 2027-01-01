@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Proto-cuneiform numerals: 10 or 6?"
+message: "Cite this dataset together with CDLI (https://cdli.earth) and Nino-cunei/uruk (doi:10.5281/zenodo.1482791)."
+type: dataset
+authors:
+  - alias: hirokisnd
+license: CC-BY-4.0
+date-released: 2027-01-01

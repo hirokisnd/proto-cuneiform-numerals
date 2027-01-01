@@ -1,0 +1,61 @@
+{
+ "G1": {
+  "n": 575,
+  "emitC": 188,
+  "emitX": 118,
+  "wrongC": 2,
+  "wrongX": 0,
+  "rates": [
+   0.9893617021276596,
+   1.0,
+   1.0,
+   0.9833333333333333
+  ],
+  "errors": [
+   [
+    "X",
+    0.921,
+    "P005428",
+    "obverse",
+    "2",
+    "7(N01) , UR4~b#"
+   ],
+   [
+    "X",
+    0.898,
+    "P005454",
+    "obverse",
+    "1.a2",
+    "8(N01) , AN MAR~a PA~a ALAN~e"
+   ]
+  ]
+ },
+ "targets": {
+  "n": 2262,
+  "emitted": {
+   "None": 1525,
+   "X": 522,
+   "C": 215
+  }
+ },
+ "G2": {
+  "balanced": 35,
+  "truth": 86,
+  "truth_by": {
+   "X": 63,
+   "C": 23
+  },
+  "emitted": 42,
+  "emitted_by": {
+   "X": 30,
+   "C": 12
+  },
+  "agree": 42,
+  "disagree": []
+ },
+ "G3": {
+  "runs": 100,
+  "passes_rates_only": 0,
+  "best_min_rate": 0.0
+ }
+}
