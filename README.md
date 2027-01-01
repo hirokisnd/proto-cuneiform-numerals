@@ -25,6 +25,10 @@ The pass mark fixed before scoring was 99%. **It was not reached in either trial
 - No specialist has checked the readings, and no photographs were consulted.
 - Area texts (GAN2, N22, N50), where N14 is 18 x N01, and derived signs (N02, N04, N19, ...) are out of scope.
 
+## Notes on single tablets
+
+- [`notes/ms-2437-total.md`](notes/ms-2437-total.md): the unexplained total "62 SAG" on MS 2437 (P006054) equals the number of entries on the tablet, not the number of people.
+
 ## Columns
 
 `cdli_id`, `period`, `surface`, `column`, `line` locate the case. `numeral_damaged` is true if the edition marks the numeral with #.

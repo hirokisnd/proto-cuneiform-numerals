@@ -3,3 +3,5 @@
 - data/readings.jsonl: one JSON object per numeral; fields are described in README.md
 - evaluation/: rules fixed before scoring, results, and every known error
 - reproduce.sh: rebuilds everything
+
+- notes/ms-2437-total.md: the closing total "62 SAG" on MS 2437 (CDLI P006054) equals its number of entries (62), not the sum of people. Interpretation is an estimate.
